@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Code2Video</string>
+    <string name="studio_subtitle">HTML • CSS • JS Studio</string>
+    <string name="tab_editor">Editor Kode</string>
+    <string name="tab_preview">Pratinjau &amp; Video</string>
+    <string name="tab_gallery">Hasil Render</string>
+    <string name="action_process_video">Proses Video</string>
+    <string name="action_rendering">Merender Video…</string>
+    <string name="action_save_gallery">Simpan ke Galeri</string>
+    <string name="action_share_video">Bagikan MP4</string>
+    <string name="action_export_zip">Ekspor ZIP</string>
+    <string name="label_aspect_ratio">Rasio Aspek</string>
+    <string name="label_quality">Kualitas</string>
+    <string name="label_fps">Frame Rate</string>
+    <string name="label_duration">Durasi</string>
+    <string name="label_engine">Mesin Render</string>
+    <string name="label_templates">Template Cepat</string>
+    <string name="server_settings_title">Server Node.js Studio</string>
+    <string name="server_url_label">URL Server Node.js</string>
+    <string name="server_test_connection">Uji Koneksi</string>
+    <string name="server_status_online">Node.js Aktif</string>
+    <string name="server_status_offline">Lokal (On-Device)</string>
+    <string name="empty_gallery_title">Belum ada video yang dirender</string>
+    <string name="empty_gallery_hint">Tulis atau pilih template kode HTML, CSS, dan JavaScript lalu tekan Proses Video untuk membuat file MP4.</string>
+</resources>

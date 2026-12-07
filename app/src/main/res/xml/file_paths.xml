@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="rendered_videos" path="videos/" />
+    <files-path name="exported_zips" path="exports/" />
+    <cache-path name="render_cache" path="." />
+</paths>

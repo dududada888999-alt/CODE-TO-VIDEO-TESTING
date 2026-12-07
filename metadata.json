@@ -1,0 +1,6 @@
+{
+  "name": "Code2Video",
+  "description": "Code-to-video studio app supporting HTML, CSS, and JavaScript with aspect ratio, quality, frame rate controls, native MP4 rendering, and Node.js render server integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

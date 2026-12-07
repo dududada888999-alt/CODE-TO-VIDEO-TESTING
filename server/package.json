@@ -1,0 +1,20 @@
+{
+  "name": "code2video-node-server",
+  "version": "1.0.0",
+  "description": "Code2Video Studio Node.js rendering server for HTML, CSS, and JavaScript to MP4 video",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test tests/server.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "optionalDependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
